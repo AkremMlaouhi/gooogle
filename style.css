@@ -1,0 +1,168 @@
+* {
+    font-family: 'Google Sans', sans-serif;
+    font-size: 17px;
+    font-weight: 500;
+    box-sizing: border-box;
+}
+body {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+
+}
+#Profile-Picture {
+    width: 2rem;
+    height: 2rem;
+    border-radius: 100%;
+    transition: box-shadow 0.3s ease;
+    cursor: pointer;
+}
+.Top-Line {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 0.5rem;
+}
+a {
+    text-decoration: none;
+}
+.Top-Line a {
+    color:rgb(106, 102, 102);
+}
+a:hover{
+    text-decoration: underline;
+}
+#Apps ,#Add ,#Camera ,#Mic ,#Search-Button {
+    border:none;
+    font-size: 1rem;
+    background: none;
+    border-radius: 50%;
+    justify-content: center;
+    align-items: center;
+    padding-top: 0.17rem;
+    padding-left: 0.3rem;
+    height:1.83rem;
+    width: 2rem;
+    cursor:pointer;
+    transition: box-shadow 0.3s ease;
+}
+#Add:hover ,#Camera:hover ,#Mic:hover ,#Search-Button:hover ,#Apps:hover,#Profile-Picture:hover {
+    box-shadow: 0 0 15px rgba(71, 71, 87, 0.7);
+
+}
+.Gooogle-Logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0px;
+    padding: 0px;
+    gap:0px;
+    
+}
+.Gooogle-Logo h6 {
+    font-size: 12vh;
+    font-weight: 500;
+    margin:0;
+    padding: 0;
+    margin-top:7vh;
+    margin-bottom: 7vh;
+}
+.Color-G {
+    color:#34A853;
+}
+.Color-B {
+    color:#4285F4;
+}
+.Color-R {
+    color:#EA4335;
+}
+.Color-Y {
+    color:#FBBC05;
+}
+.Search-Bar {
+    width: 50%;
+    max-width: 584px;
+    height: 44px;
+    border:1px solid #dfe1e5;
+    border-radius: 25px;
+    padding: 0 16px;
+    gap:8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+#Search-Bar-Input {
+    flex:1;
+    width: 10px;
+    height: 50p;
+    border: none;
+    background: none;
+    font-size: 16px;
+    outline: none;
+}
+#Search-Bar-Input:focus {
+    outline: none;
+}
+.Below-Search-Bar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;  
+    margin-top: 4vh;
+}
+.Below-Search-Bar button {
+    border:1px solid transparent;
+    font-size: 14px;
+    background-color: #efefefa0;
+    border-radius: 10px ;
+    padding: 10px;
+}
+.Below-Search-Bar button:hover {
+    border:1px solid #dfe1e5;
+}
+.Language-div {
+    margin-top: 4vh;
+}
+.Language-div p{
+    
+    font-size: 12px;
+    color: gray;
+}
+.Language-div p a {
+    font-size: 12px;
+}
+.Bottom-Line {
+    margin-top: auto;
+    margin-bottom: 0;
+    padding-top:0 ;
+    width: 100%;
+}
+.Bottom-Line p {
+    margin-left: 1.5rem;
+    font-size: 14px;
+    color: rgb(58, 58, 58);
+}
+#Other {
+
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+}
+#Bottom-Seperator {
+    flex: 1;
+}
+#Other a{
+    color: rgb(58, 58, 58);
+    font-size: 14px;
+}
+
